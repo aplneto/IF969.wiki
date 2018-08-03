@@ -46,7 +46,7 @@ Instalando o Eclipse
 
 O Eclipse não possui uma IDE exclusiva para Python, mas esse problema pode ser corrigido através do plugin Pydev. Para instalar o eclipse siga os passos abaixo:
 
-1. Vá até o site do [Eclipse](https://www.eclipse.org e faça [download](https://www.eclipse.org/downloads/packages/) de um pacote da sua preferência (qualquer uma das IDEs disponíveis pode ser utilizada, não importa se de Java, PHP, C/C++...).
+1. Vá até o site do [Eclipse](https://www.eclipse.org) e faça [download](https://www.eclipse.org/downloads/packages/) de um pacote da sua preferência (qualquer uma das IDEs disponíveis pode ser utilizada, não importa se de Java, PHP, C/C++...).
 1. Depois de instalar e executar o Eclipse pela primeira vez, acesse o menu superior "Help" e em seguida clique em "Install New Software..."
 1. Na parte superior clique no botão "Add.."
 1. No campo superior digite PyDev e no campo inferior cole o seguinte link: http://pydev.org/updates ou ainda https://dl.bintray.com/fabioz/pydev/4.5.5/
