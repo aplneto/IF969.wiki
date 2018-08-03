@@ -85,31 +85,3 @@ Em Python 3, todos os objetos herdam características da classe built-in object.
 Duas classes distintas podem ter métodos que compartilham o mesmo nome, mas que funcionam de maneira diferente, ou possuem parâmetros diferentes.
 
 **Encapsulamento**: É a ideia de esconder do usuário determinadas ideias ou detalhes internos, tornando partes do sistema o mais independente possível. Imagine, por exemplo, um controle remoto de televisão. Quando um usuário assistindo TV pressiona o botão de mudança de canal, não importa para o usuário o processo que faz com que a televisão troque de canal, apenas que ela execute a sua função com sucesso. Esse é um exemplo de encapsulamento.
-
-# Objetos em Python - Guia Relâmpago
-
-Para declarar um novo objeto em Python, usa-se a palavra reservada _Class_ seguida pelo nome da classe.
-Caso a classe que você está declarando herde características de uma ou mais classes já existentes, após declarar o nome da classe, entre parêntesis, você deve declarar as classes da qual ela herda características.
-
-```python
-class Coisa():
-```
-Ou ainda:
-
-```python
-class OutraCoisa(Coisa):
-```
-
-A primeira classe é uma superclasse, não herda características de nenhuma outra classe. Já a classe OutraCoisa herda características da classe Coisa, sendo então uma subclasse desta.
-
-O momento de instanciação de uma variável é o momento em que a variável passa a existir. Se essa variável for um objeto, essa instanciação acontece através de um método especial (dunder methods, magic methods). Métodos especiais são métodos com características especificas de Python, eles são marcados por dois underlines antes e depois do nome.
-O método especial que controla o momento de instanciação de uma variável é o init.
-
-```python
-class Funcionario():
-	def __init__ (self, nome, idade, cpf, matricula):
-		self.nome = nome
-		self.idade = idade
-		self.cpf = cpf
-		self.matricula = matricula
-```
