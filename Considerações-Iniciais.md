@@ -5,14 +5,14 @@ Para instalar o Python, você pode seguir para o site oficial [Python.org](https
 
 Caso utilize o linux, você pode fazer a instalação através do Terminal usando os comandos padrões:
 
-`bash
+```bash
 sudo apt-get install python3
-`
+```
 Ou ainda:
 
-`bash
+```bash
 sudo apt-get install anaconda
-`
+```
 
 # Numpy
 
