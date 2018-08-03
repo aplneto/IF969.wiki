@@ -1,9 +1,3 @@
-Algoritmos e Estruturas de Dados - [IF969](https://sites.google.com/a/cin.ufpe.br/if969-aeds-rvimieiro/)
-
-Repositório contendo códigos estudados na cadeira IF969, CIn, UFPE.
-
-[Orientação a Objetos](https://github.com/aplneto/IF969/wiki/Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
-
 # ![Python](https://www.python.org/static/img/python-logo.png)
 
 A cadeira de Algoritmos e Estruturas de Dados utiliza a linguagem Python nos projetos e maioria dos códigos apresentados pelo professor (algumas estruturas e algoritmos são vistos apenas em pseudo-código), por isso é essencial a instalação do Python no seu computador.
