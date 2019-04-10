@@ -1,5 +1,5 @@
 [![home][home-icon]](../wiki/Home "Home")
-[![view-code][py-icon]](https://github.com/aplneto/IF969 "Repositório")
+[![view-code][py-icon]](../../ "Repositório")
 [![readme][info-icon]](https://github.com/aplneto/IF969/blob/master/README.md "README.md")
 [![python][python-icon]](https://docs.python.org/3/ "Documentação")
 
