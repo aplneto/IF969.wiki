@@ -4,7 +4,9 @@ Se você ainda não instalou, ou não sabe como instalar o Python no seu computa
 
 Já leu o [README] do repositório?
 
+## Índice
 
+- [Instalação][install]
 
 
 <!-- links -->
