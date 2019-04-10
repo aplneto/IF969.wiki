@@ -1,5 +1,13 @@
-Algoritmos e Estruturas de Dados - [IF969](https://sites.google.com/a/cin.ufpe.br/if969-aeds-rvimieiro/)
+Bem-vindo a Wiki de Algoritmos e Estruturas de Dados.
 
-Repositório da Monitoria da Cadeira **Algoritmos e Estruturas de Dados (IF969)**.
+Se você ainda não instalou, ou não sabe como instalar o Python no seu computador, siga o [link][install] para obter ajuda com a instalação.
 
-[Tutorial de instalação dos softwares necessários](https://github.com/aplneto/IF969/wiki/Python)
+Já leu o [README] do repositório?
+
+
+
+
+<!-- links -->
+
+[install]: https://github.com/aplneto/IF969/wiki/Python
+[README]: https://github.com/aplneto/IF969/blob/master/README.md
