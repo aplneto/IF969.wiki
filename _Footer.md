@@ -1,5 +1,5 @@
 [![home][home-icon]](../wiki/Home "Home")
-[![readme][info-icon]](https://github.com/aplneto/IF969/blob/master/README.md "README.MD")
+[![readme][info-icon]](https://github.com/aplneto/IF969/blob/master/README.md "README.md")
 
 <!-- imagens (24px para icons do rodapé) -->
 
