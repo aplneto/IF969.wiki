@@ -7,9 +7,17 @@ Já leu o [README] do repositório?
 ## Índice
 
 - [Instalação][install]
+- CHEATSHEET: Python 3
+- Orientação a Objetos
+    - Referências e Objetos
+    - Classes
+    - Encapsulamento
+    - Herança
+    - Polimorfismo
+    - [CHEATSHEET: Métodos Mágicos](../CHEATSHEET:-Métodos-Especiais)
 
 
 <!-- links -->
 
-[install]: https://github.com/aplneto/IF969/wiki/Python
+[install]: ../Python
 [README]: https://github.com/aplneto/IF969/blob/master/README.md
