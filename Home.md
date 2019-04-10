@@ -19,5 +19,5 @@ Já leu o [README] do repositório?
 
 <!-- links -->
 
-[install]: ../Python
+[install]: ../wiki/Python
 [README]: https://github.com/aplneto/IF969/blob/master/README.md
