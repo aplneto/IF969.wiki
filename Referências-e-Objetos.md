@@ -34,3 +34,34 @@ O procedimento acima deve resultar no seguinte output:
 Note que, no entanto, o valor da variável singer permanece inalterado. Isto é, o método `upper()` criou um novo objeto do tipo `str`, mas não alterou o valor do objeto existente.
 
 O comportamento dos objetos imutáveis fica ainda mais claro quando se trata de números inteiro, `int` e caracteres (strings de tamanho 1). Estes objetos são previamente inicializados e armazenados na memória, assim atribuir uma variável a um desses valores significa fazer a variável apontar para um endereço certo na memória. Duas variáveis com o mesmo valor, nesse caso, apontam para o mesmo endereço na memória. Você pode conferir usando a função `id`.
+
+```python3
+num = 1
+numero = 1
+
+id(num) == id(numero)
+id(1) == id(num)
+```
+```
+>> True
+>> True
+```
+A função id retorna a identidade do objeto, e por identidade entenda como posição na memória RAM.
+Os objetos imutáveis são `bool`, `int`, `float`, `tuple`, `str`, `frozenset` e `bytes`.
+
+## Mutáveis
+
+Os objetos mutáveis, por outro lado, são objetos cujo valor na memória RAM pode ser alterado. Embora esses objetos possuam métodos que podem retornar novos objetos do mesmo tipo que eles, eles possuem, também, métodos para alterarem seu valor interno.
+Veja as listas por exemplo. Ao usar o método `append` o valor interno na memória é alterado.
+
+```python3
+psy = []
+latino = psy
+psy.append("Gangnam Style")
+print(latino[0])
+```
+
+O código acima deve gerar o seguinte resultado:
+
+```
+>> Gangnam Style
