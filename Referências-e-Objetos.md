@@ -66,6 +66,12 @@ O código acima deve gerar o seguinte resultado:
 ```
 >> Gangnam Style
 ```
-Isso acontece pois tanto a variável `psy` quanto a variável `latino` estão apontando para o mesmo objeto do tipo `list`.
 
-Por padrão, todos os objetos criados pelo usuário são mutáveis, mas é possível, com alguns artifícios na implementação de uma classe, simular imutabilidade. Além desses, objetos do tipo `list`, `dict` e `set`.
+Isso acontece pois tanto a variável `psy` quanto a variável `latino` estão apontando para o mesmo objeto do tipo `list`, que foi inicializado com o construtor `[]`. A inicialização das variáveis é equivalente.
+
+```python3
+psy = latino = []
+```
+No código acima, as variáveis estariam apontado para a mesma lista.
+
+Por padrão, todos os objetos criados pelo usuário são mutáveis, mas é possível, com alguns artifícios na implementação de uma classe, simular imutabilidade. Além desses, objetos do tipo `list`, `dict` e `set` também são objetos mutáveis.
