@@ -9,12 +9,15 @@ Já leu o [README] do repositório?
 - [Instalação][install]
 - CHEATSHEET: Python 3
 - Orientação a Objetos
-    - Referências e Objetos
+    - [Referências e Objetos](wiki/Refer%C3%AAncias-e-Objetos "Orientação a Objetos I")
     - Classes
     - Encapsulamento
     - Herança
     - Polimorfismo
     - [CHEATSHEET: Métodos Mágicos](../CHEATSHEET:-Métodos-Especiais)
+
+## Links
+- Cheatograpy - Python Cheatsheet: https://www.cheatography.com/davechild/cheat-sheets/python/
 
 
 <!-- links -->
