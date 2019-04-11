@@ -1,4 +1,4 @@
-[![home][home-icon]](../wiki/Home "Home")
+[![home][home-icon]](/Home "Home")
 [![view-code][py-icon]](../ "Repositório")
 [![readme][info-icon]](../blob/master/README.md "README.md")
 [![python][python-icon]](https://docs.python.org/3/ "Documentação")
