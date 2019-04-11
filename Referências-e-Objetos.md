@@ -1,6 +1,36 @@
 # Orientação a Objetos I
 
+## Apontadores, Memória e Referências
+
+Criar uma variável, especialmente em Python, é um processo bastante simples. Basta escolher o nome da sua variável e atribuir a ela o valor desejado. Por exemplo:
+
+```Python3
+singer = "Lana del Rey"
+```
+O procedimento acima resultou na inicialização de uma variável do tipo `str` cujo valor é `"Lana del Rey"`. Esse valor é armazenado na memória RAM do computador e a variável `singer` é uma referência ou apontador para o endereço de memória que armazena esse valor.
+
+## Objetos em Python
+
 Em Python, TUDO É OBJETO. Strings, inteiros, floats, listas, dicionários... todas as estruturas de dados nativas de Python se comportam como objetos e possuem métodos e atributos associados. Uma vez dito isso, é fácil entender o funcionamento de referências em Python.
 
-Você pode dividir os objetos em Python em estruturas de dados e tipos de dados.
-Os tipos de dados são
+Os objetos nativos de Python são de dois tipos:
+
+## Imutáveis
+
+Os objetos imutáveis, como o próprio nome sugere, não podem ser modificados. As operações e métodos destes objetos costumam retornar novas objetos do mesmo tipo (ou de tipos diferentes), mas não modificam o valor da variável em que o objeto está armazenado.
+Veja como exemplo o comportamento do método `upper()` da classe `str`.
+
+```python3
+
+singer = "lana del rey"
+print(singer.upper())
+```
+
+O procedimento acima deve resultar no seguinte output:
+```
+>> LANA DEL REY
+```
+
+Note que, no entanto, o valor da variável singer permanece inalterado. Isto é, o método `upper()` criou um novo objeto do tipo `str`, mas não alterou o valor do objeto existente.
+
+O comportamento dos objetos imutáveis fica ainda mais claro quando se trata de números inteiro, `int` e caracteres (strings de tamanho 1). Estes objetos são previamente inicializados e armazenados na memória, assim atribuir uma variável a um desses valores significa fazer a variável apontar para um endereço certo na memória. Duas variáveis com o mesmo valor, nesse caso, apontam para o mesmo endereço na memória. Você pode conferir usando a função `id`.
