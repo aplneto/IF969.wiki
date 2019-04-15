@@ -10,7 +10,7 @@ Já leu o [README] do repositório?
 - CHEATSHEET: Python 3
 - Orientação a Objetos
     - [Referências e Objetos](wiki/Refer%C3%AAncias-e-Objetos "Orientação a Objetos I")
-    - Classes
+    - [Classes](wiki/Classes)
     - Encapsulamento
     - Herança
     - Polimorfismo
